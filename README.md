@@ -1,3 +1,3 @@
-- 👋 Hey, I’m Thiri Kyi.
+- 👋 Hey, I’m Thiri Kyi, creator of specdio.app .
 - 📫 You can reach me at [LinkedIn](https://www.linkedin.com/in/thantthirimyokyi/) or tianakyi@gmail.com
 - I fancy to work on Data,AI and ML projects.
